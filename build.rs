@@ -81,6 +81,7 @@ fn generate_bindings(src_dir: path::PathBuf) {
         .allowlist_function("vdprintf")
         .allowlist_type("bpf_.+")
         .allowlist_type("btf_.+")
+        .allowlist_type("libbpf_.+")
         .allowlist_type("xdp_.+")
         .allowlist_type("perf_.+")
         .allowlist_var("BPF_.+")
